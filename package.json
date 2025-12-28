@@ -19,7 +19,7 @@
     "autoprefixer": "^10.4.21",
     "bcryptjs": "^3.0.2",
     "mermaid": "^10.9.4",
-    "next": "^15.0.3",
+    "next": "15.0.7",
     "next-auth": "^4.24.11",
     "next-themes": "^0.2.1",
     "pg": "^8.16.3",
